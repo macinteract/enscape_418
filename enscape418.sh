@@ -31,7 +31,7 @@ proc1="Archicad"
 proc2="Vectorworks"
 proc3="SketchUp"
 proc4="Rhinoceros"
-ansibledir="/Library/Addigy/ansible/packages/Enscape (4.18.1)"
+ansibledir="/Library/Addigy/ansible/packages/Enscape 4.18.1 (4.18.1)"
 
 # Check to see if any of those processes are running
 for pname in "$proc1" "$proc2" "$proc3" "$proc4"
@@ -130,7 +130,7 @@ tar -zxf enscape_4_18_1.tar.gz
 cat <<EOF > "$ansibledir/enscape418_install_script.sh"
 #!/bin/bash
 
-su AddigySSH -c 'sudo "/Volumes/Enscape Installer/Enscape Installer.app/Contents/MacOS/Enscape.Installer" -gui=0 -configFile="/Library/Addigy/ansible/packages/Enscape (4.18.1)/enscape_config3.xml" -quiet=1'
+su AddigySSH -c 'sudo "/Volumes/Enscape Installer/Enscape Installer.app/Contents/MacOS/Enscape.Installer" -gui=0 -configFile="/Library/Addigy/ansible/packages/Enscape 4.18.1 (4.18.1)/enscape_config3.xml" -quiet=1'
 EOF
 
 sh "$ansibledir/enscape418_install_script.sh"
